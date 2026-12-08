@@ -5,6 +5,8 @@
 
 ![ตัวอย่างคลิปที่สกิลทำได้](docs/preview.jpg)
 
+🎬 **คลิปตัวอย่าง:** [docs/thai-77-provinces.mp4](docs/thai-77-provinces.mp4)
+
 ---
 
 ## ✨ ทำอะไรได้บ้าง
@@ -145,7 +147,7 @@ blueprint-map-video/
 ├── README.md             ← ไฟล์ที่คุณกำลังอ่าน
 ├── README.html           ← ฉบับเปิดในเบราว์เซอร์
 ├── .env.example          ← แม่แบบตั้งค่า ElevenLabs
-├── docs/preview.jpg
+├── docs/                 ← ภาพตัวอย่าง + คลิปตัวอย่าง (thai-77-provinces.mp4)
 ├── examples/             ← ตัวอย่างบทคลิป
 ├── references/spec.md    ← คู่มือช่องข้อมูลทั้งหมด
 ├── data/                 ← แผนที่ 77 จังหวัด + เครดิต
