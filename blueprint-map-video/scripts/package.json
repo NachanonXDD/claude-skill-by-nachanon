@@ -1,0 +1,6 @@
+{
+  "name": "blueprint-map-video-scripts",
+  "private": true,
+  "description": "Renderer deps for the blueprint-map-video skill",
+  "dependencies": { "three": "^0.187.0", "puppeteer-core": "^26.0.0", "@fontsource/kanit": "^5.3.1" }
+}
