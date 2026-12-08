@@ -6,7 +6,16 @@
 |---|---|
 | [**blueprint-map-video**](blueprint-map-video/) | ทำคลิปแนวตั้งแผนที่ 3D สไตล์พิมพ์เขียว พร้อมเสียงพากย์ไทย ด้วยประโยคเดียว |
 
+**คลิปตัวอย่าง**
 ![ตัวอย่าง](blueprint-map-video/docs/preview.jpg)
+
+
+
+https://github.com/user-attachments/assets/c74458ed-3c0e-45f3-ae7f-586387c9c9c5
+
+
+
+
 
 ## ⬇️ ดาวน์โหลดและติดตั้ง
 
