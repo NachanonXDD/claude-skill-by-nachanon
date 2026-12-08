@@ -3,10 +3,11 @@ h1{font-size:34px;color:#fff}h2{color:#ffd23f;border-bottom:1px solid #1f3352;pa
 a{color:#6fc0ff}img{max-width:100%;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #23395c;padding:8px 12px;text-align:left;vertical-align:top}th{background:#12223b}
 code{background:#12223b;padding:2px 6px;border-radius:6px;color:#ffd23f}pre{background:#0d1a2e;padding:14px;border-radius:12px;overflow:auto;border:1px solid #1f3352}pre code{background:none;color:#cfe3ff;padding:0}
-blockquote{border-left:4px solid #ffd23f;margin:12px 0;padding:6px 16px;background:#101e33;border-radius:0 10px 10px 0}hr{border:0;border-top:1px solid #1f3352;margin:32px 0}</style></head><body><h1>🗺️ Blueprint Map Video — สกิลทำคลิปแผนที่ 3D ให้ Claude</h1>
+blockquote{border-left:4px solid #ffd23f;margin:12px 0;padding:6px 16px;background:#101e33;border-radius:0 10px 10px 0}hr{border:0;border-top:1px solid #1f3352;margin:32px 0}.vid{display:flex;justify-content:center;margin:24px 0}.vid video{width:360px;max-width:100%;border-radius:22px;border:4px solid #e6ebf2;box-shadow:0 12px 34px rgba(0,0,0,.55);background:#000}.vidcap{text-align:center;color:#9cb3d1;font-size:14px;margin-top:-10px}</style></head><body><h1>🗺️ Blueprint Map Video — สกิลทำคลิปแผนที่ 3D ให้ Claude</h1>
 <p>ทำคลิปแนวตั้ง 9:16 สไตล์ <strong>แผนที่พิมพ์เขียว 3D</strong> พร้อม <strong>เสียงพากย์ไทย</strong> ด้วยประโยคเดียว
 ใช้กับ <strong>Claude Code</strong> บนคอมของคุณ · ฟรี (เสียง ElevenLabs เลือกใช้ได้ด้วย key ของคุณเอง)</p>
-<p><img alt="ตัวอย่างคลิปที่สกิลทำได้" src="docs/preview.jpg" /></p>
+<p><img alt="ตัวอย่างคลิปที่สกิลทำได้" src="docs/preview.jpg" /></p><div class="vid"><video src="docs/thai-77-provinces.mp4" controls playsinline preload="metadata"></video></div><p class="vidcap">คลิปตัวอย่างที่ทำด้วยสกิลนี้ (กดเล่นได้เลย)</p>
+<p>🎬 <strong>คลิปตัวอย่าง:</strong> <a href="docs/thai-77-provinces.mp4">docs/thai-77-provinces.mp4</a></p>
 <hr />
 <h2>✨ ทำอะไรได้บ้าง</h2>
 <ul>
@@ -197,7 +198,7 @@ node scripts/make_video.mjs --doctor                           # เช็กเ
 ├── README.md             ← ไฟล์ที่คุณกำลังอ่าน
 ├── README.html           ← ฉบับเปิดในเบราว์เซอร์
 ├── .env.example          ← แม่แบบตั้งค่า ElevenLabs
-├── docs/preview.jpg
+├── docs/                 ← ภาพตัวอย่าง + คลิปตัวอย่าง (thai-77-provinces.mp4)
 ├── examples/             ← ตัวอย่างบทคลิป
 ├── references/spec.md    ← คู่มือช่องข้อมูลทั้งหมด
 ├── data/                 ← แผนที่ 77 จังหวัด + เครดิต
